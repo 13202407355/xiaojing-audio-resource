@@ -1,0 +1,214 @@
+[
+    {
+        "id":  "seed-vocal-chain",
+        "title":  "直播人声混音预设链合集",
+        "category":  "presets",
+        "access":  "VIP免费",
+        "price":  "",
+        "description":  "适合 Studio One、Cubase、FL Studio 的直播人声处理链，包含降噪、EQ、压缩、混响和延迟参数说明。",
+        "tags":  [
+                     "人声",
+                     "直播",
+                     "Studio One",
+                     "Waves"
+                 ],
+        "downloadUrl":  "#",
+        "coverUrl":  "",
+        "downloads":  12600,
+        "status":  "published",
+        "createdAt":  "2026-05-17T00:00:00.000Z",
+        "updatedAt":  "2026-05-17T00:00:00.000Z"
+    },
+    {
+        "id":  "seed-drum-samples",
+        "title":  "流行编曲鼓组采样包",
+        "category":  "samples",
+        "access":  "积分",
+        "price":  "38积分",
+        "description":  "包含 Kick、Snare、Clap、Hi-hat、Fill 和 FX，上手即可用于流行、说唱、短视频配乐。",
+        "tags":  [
+                     "鼓组",
+                     "采样",
+                     "编曲"
+                 ],
+        "downloadUrl":  "#",
+        "coverUrl":  "",
+        "downloads":  9800,
+        "status":  "published",
+        "createdAt":  "2026-05-16T00:00:00.000Z",
+        "updatedAt":  "2026-05-16T00:00:00.000Z"
+    },
+    {
+        "id":  "seed-ai-cover-course",
+        "title":  "AI翻唱工程环境搭建课程",
+        "category":  "courses",
+        "access":  "付费",
+        "price":  "¥69",
+        "description":  "从声卡路由、伴奏分离、模型推理到后期修音，适合想做 AI 翻唱和直播互动的用户。",
+        "tags":  [
+                     "AI翻唱",
+                     "课程",
+                     "声卡路由"
+                 ],
+        "downloadUrl":  "#",
+        "coverUrl":  "",
+        "downloads":  7100,
+        "status":  "published",
+        "createdAt":  "2026-05-15T00:00:00.000Z",
+        "updatedAt":  "2026-05-15T00:00:00.000Z"
+    },
+    {
+        "id":  "seed-studio-one-template",
+        "title":  "Studio One 流行歌工程模板",
+        "category":  "projects",
+        "access":  "VIP免费",
+        "price":  "",
+        "description":  "包含轨道分组、总线、效果发送、主唱和和声处理链，适合快速开新工程。",
+        "tags":  [
+                     "Studio One",
+                     "工程模板",
+                     "流行歌"
+                 ],
+        "downloadUrl":  "#",
+        "coverUrl":  "",
+        "downloads":  6500,
+        "status":  "published",
+        "createdAt":  "2026-05-14T00:00:00.000Z",
+        "updatedAt":  "2026-05-14T00:00:00.000Z"
+    },
+    {
+        "id":  "seed-soundcard-routing",
+        "access":  "VIP免费",
+        "coverUrl":  "",
+        "title":  "直播声卡路由配置资料包",
+        "tags":  [
+                     "声卡",
+                     "直播路由",
+                     "OBS",
+                     "Voicemeeter"
+                 ],
+        "category":  "routing",
+        "downloadUrl":  "#",
+        "price":  "",
+        "description":  "覆盖 OBS、Voicemeeter、Studio One 监听与直播输出路由，适合直播间快速排查声音链路。",
+        "downloads":  5800,
+        "status":  "published",
+        "createdAt":  "2026-05-13T00:00:00.000Z",
+        "updatedAt":  "2026-05-13T00:00:00.000Z"
+    },
+    {
+        "id":  "seed-vocal-tuning",
+        "access":  "VIP免费",
+        "coverUrl":  "",
+        "title":  "K歌人声精修调音预设",
+        "tags":  [
+                     "人声",
+                     "K歌",
+                     "调音预设"
+                 ],
+        "category":  "vocal",
+        "downloadUrl":  "#",
+        "price":  "",
+        "description":  "包含亮声、厚声、通透、温柔、直播K歌多种人声方向，可用于快速建立个人音色。",
+        "downloads":  5200,
+        "status":  "published",
+        "createdAt":  "2026-05-12T00:00:00.000Z",
+        "updatedAt":  "2026-05-12T00:00:00.000Z"
+    },
+    {
+        "id":  "seed-podcast-chain",
+        "access":  "积分",
+        "coverUrl":  "",
+        "title":  "播客配音降噪与响度模板",
+        "tags":  [
+                     "播客",
+                     "配音",
+                     "降噪",
+                     "响度"
+                 ],
+        "category":  "broadcast",
+        "downloadUrl":  "#",
+        "price":  "28积分",
+        "description":  "适合播客、口播、课程录制和短视频旁白，包含降噪、压缩、响度标准和导出建议。",
+        "downloads":  4300,
+        "status":  "published",
+        "createdAt":  "2026-05-11T00:00:00.000Z",
+        "updatedAt":  "2026-05-11T00:00:00.000Z"
+    },
+    {
+        "id":  "seed-mastering-template",
+        "access":  "付费",
+        "coverUrl":  "",
+        "title":  "流行歌曲混音母带参考模板",
+        "tags":  [
+                     "混音",
+                     "母带",
+                     "总线"
+                 ],
+        "category":  "mixing",
+        "downloadUrl":  "#",
+        "price":  "¥49",
+        "description":  "包含总线处理、参考响度、低频控制和母带导出流程，适合发布前统一歌曲质感。",
+        "downloads":  3900,
+        "status":  "published",
+        "createdAt":  "2026-05-10T00:00:00.000Z",
+        "updatedAt":  "2026-05-10T00:00:00.000Z"
+    },
+    {
+        "id":  "seed-free-soundcard-checklist",
+        "access":  "免费",
+        "coverUrl":  "",
+        "title":  "声卡调试前检查清单",
+        "tags":  [
+                     "免费",
+                     "声卡",
+                     "检查清单"
+                 ],
+        "category":  "soundcard",
+        "downloadUrl":  "#",
+        "price":  "免费",
+        "description":  "整理声卡驱动、采样率、麦克风增益、监听、OBS采集等基础检查项，适合新用户调试前自查。",
+        "downloads":  8600,
+        "status":  "published",
+        "createdAt":  "2026-05-09T00:00:00.000Z",
+        "updatedAt":  "2026-05-09T00:00:00.000Z"
+    },
+    {
+        "id":  "seed-free-vocal-eq",
+        "access":  "免费",
+        "coverUrl":  "",
+        "title":  "人声EQ入门参数参考",
+        "tags":  [
+                     "免费",
+                     "人声",
+                     "EQ"
+                 ],
+        "category":  "vocal",
+        "downloadUrl":  "#",
+        "price":  "免费",
+        "description":  "提供男声、女声、口播、K歌常见 EQ 调整方向，帮助普通用户理解闷、刺、薄、糊的处理思路。",
+        "downloads":  7900,
+        "status":  "published",
+        "createdAt":  "2026-05-08T00:00:00.000Z",
+        "updatedAt":  "2026-05-08T00:00:00.000Z"
+    },
+    {
+        "id":  "seed-free-obs-audio",
+        "access":  "免费",
+        "coverUrl":  "",
+        "title":  "OBS直播声音设置教程",
+        "tags":  [
+                     "免费",
+                     "OBS",
+                     "直播"
+                 ],
+        "category":  "routing",
+        "downloadUrl":  "#",
+        "price":  "免费",
+        "description":  "适合直播新手的 OBS 声音采集设置说明，包含桌面声、麦克风、监听和常见无声问题排查。",
+        "downloads":  7300,
+        "status":  "published",
+        "createdAt":  "2026-05-07T00:00:00.000Z",
+        "updatedAt":  "2026-05-07T00:00:00.000Z"
+    }
+]

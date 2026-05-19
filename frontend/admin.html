@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>资料后台 - 小景资源</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="admin-page">
+    <header class="site-header">
+      <div class="top-strip">
+        <div class="container top-strip__inner">
+          <span>资料维护后台</span>
+          <nav aria-label="后台快捷入口">
+            <a href="index.html">返回首页</a>
+            <a href="#resourceForm">新增资料</a>
+            <button class="plain-nav-button" type="button" id="logoutButton">退出登录</button>
+          </nav>
+        </div>
+      </div>
+      <div class="container masthead">
+        <a class="brand" href="index.html">
+          <span class="brand__mark">A</span>
+          <span>
+            <strong>小景资源</strong>
+            <small>Resource Admin</small>
+          </span>
+        </a>
+        <div class="admin-summary" id="adminSummary">正在读取资料...</div>
+      </div>
+    </header>
+
+    <main class="container admin-layout">
+      <section class="admin-panel">
+        <div class="section-heading section-heading--compact">
+          <div>
+            <span class="eyebrow">Resource Editor</span>
+            <h1>上传和维护音频资料</h1>
+          </div>
+          <button class="button button--primary" type="button" id="newResource">新建资料</button>
+        </div>
+
+        <form class="resource-form" id="resourceForm">
+          <input type="hidden" name="id" />
+
+          <label>
+            资料标题
+            <input name="title" required placeholder="例如：直播人声混音预设链合集" />
+          </label>
+
+          <div class="form-grid">
+            <label>
+              分类
+              <select name="category" required>
+                <option value="samples">采样音色</option>
+                <option value="presets">混音预设</option>
+                <option value="projects">工程模板</option>
+                <option value="courses">教程课程</option>
+                <option value="plugins">插件工具</option>
+                <option value="soundcard">声卡调试</option>
+                <option value="routing">直播路由</option>
+                <option value="vocal">人声调音</option>
+                <option value="ai-cover">AI翻唱</option>
+                <option value="recording">录音棚</option>
+                <option value="broadcast">播客配音</option>
+                <option value="mixing">混音母带</option>
+              </select>
+            </label>
+            <label>
+              权限
+              <select name="access">
+                <option value="VIP免费">VIP免费</option>
+                <option value="免费">免费</option>
+                <option value="积分">积分</option>
+                <option value="付费">付费</option>
+              </select>
+            </label>
+            <label>
+              积分/价格
+              <input name="price" placeholder="例如：38积分 / ¥29" />
+            </label>
+            <label>
+              状态
+              <select name="status">
+                <option value="published">上架</option>
+                <option value="draft">草稿</option>
+              </select>
+            </label>
+          </div>
+
+          <label>
+            简介
+            <textarea name="description" required placeholder="说明适用场景、包含内容、宿主版本、插件要求等"></textarea>
+          </label>
+
+          <div class="form-grid">
+            <label>
+              标签
+              <input name="tags" placeholder="人声, 直播, Studio One, Waves" />
+            </label>
+            <label>
+              外部下载链接
+              <input name="downloadUrl" placeholder="网盘链接或对象存储地址" />
+              <span class="field-help">大文件、课程包、音色包建议先上传到网盘或对象存储，再把链接填在这里。</span>
+            </label>
+          </div>
+
+          <div class="upload-grid">
+            <label>
+              上传封面图
+              <input name="coverFile" type="file" accept="image/*" />
+              <span class="field-help">可选。上传后自动写入封面地址。</span>
+            </label>
+            <label>
+              上传资料文件
+              <input name="assetFile" type="file" accept=".zip,.rar,.7z,.wav,.mp3,.flac,.aiff,.als,.song,.logicx,.fst,.fxp,.pdf,.doc,.docx" />
+              <span class="field-help">可选。适合封面、小预设包、PDF、小型音频包；大文件请使用外部下载链接。</span>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button class="button button--primary" type="submit">保存资料</button>
+            <button class="button button--ghost button--light" type="reset">清空</button>
+            <span id="formMessage" role="status"></span>
+          </div>
+        </form>
+      </section>
+
+      <section class="admin-panel">
+        <div class="section-heading section-heading--compact">
+          <div>
+            <span class="eyebrow">Current Data</span>
+            <h2>已维护资料</h2>
+          </div>
+          <input class="admin-search" id="adminSearch" type="search" placeholder="搜索后台资料" />
+        </div>
+        <div class="admin-table" id="adminTable"></div>
+      </section>
+
+      <section class="admin-panel">
+        <div class="section-heading section-heading--compact">
+          <div>
+            <span class="eyebrow">Agent Program</span>
+            <h2>代理申请</h2>
+          </div>
+          <input class="admin-search" id="agentSearch" type="search" placeholder="搜索代理申请" />
+        </div>
+        <div class="admin-table" id="agentTable"></div>
+      </section>
+    </main>
+
+    <script src="admin.js"></script>
+  </body>
+</html>
