@@ -610,7 +610,7 @@ const server = http.createServer(async (req, res) => {
 });
 
 ensureStorage().then(() => {
-  server.listen(port, "127.0.0.1", () => {
-    console.log(`Xiaojing resource site running at http://127.0.0.1:${port}`);
+  server.listen(port, "0.0.0.0", () => {
+    console.log(`Xiaojing resource site running on port ${port}`);
   });
 });
