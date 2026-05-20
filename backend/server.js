@@ -33,6 +33,7 @@ const mimeTypes = {
   ".wav": "audio/wav",
   ".mp3": "audio/mpeg",
   ".flac": "audio/flac",
+  ".mp4": "video/mp4",
   ".pdf": "application/pdf",
 };
 

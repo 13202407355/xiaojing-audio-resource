@@ -1064,6 +1064,59 @@ textarea {
   font-weight: 800;
 }
 
+.section-note {
+  max-width: 480px;
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+  font-weight: 600;
+}
+
+.ai-video-section {
+  padding-top: 10px;
+}
+
+.ai-video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ai-video-card {
+  overflow: hidden;
+  border: 1px solid rgba(217, 164, 65, 0.24);
+  border-radius: 8px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(248, 250, 252, 0.98)),
+    #fff;
+  box-shadow: 0 22px 52px rgba(17, 24, 33, 0.08);
+}
+
+.ai-video-card video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  max-height: 520px;
+  background: #0f1720;
+  object-fit: cover;
+}
+
+.ai-video-card div {
+  padding: 16px;
+}
+
+.ai-video-card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.ai-video-card p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: 14px;
+}
+
 .filter-tabs {
   display: flex;
   gap: 8px;
@@ -1992,6 +2045,7 @@ textarea {
 
   .vip-grid,
   .resource-grid,
+  .ai-video-grid,
   .tuning-grid,
   .tuning-list,
   .commission-grid,
@@ -2060,6 +2114,7 @@ textarea {
 
   .vip-grid,
   .resource-grid,
+  .ai-video-grid,
   .tuning-grid,
   .tuning-list,
   .commission-grid,
