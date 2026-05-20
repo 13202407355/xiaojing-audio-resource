@@ -37,6 +37,8 @@ const mimeTypes = {
   ".pdf": "application/pdf",
 };
 
+const streamableTypes = new Set([".mp4", ".mp3", ".wav", ".flac"]);
+
 const seedResources = [
   {
     id: "seed-vocal-chain",
@@ -592,7 +594,39 @@ async function serveStatic(req, res, url) {
     const stat = await fs.stat(target);
     const file = stat.isDirectory() ? path.join(target, "index.html") : target;
     const ext = path.extname(file).toLowerCase();
-    res.writeHead(200, { "content-type": mimeTypes[ext] || "application/octet-stream" });
+    const fileStat = await fs.stat(file);
+    const contentType = mimeTypes[ext] || "application/octet-stream";
+    const range = req.headers.range;
+    if (range && streamableTypes.has(ext)) {
+      const match = range.match(/bytes=(\d*)-(\d*)/);
+      const start = match && match[1] ? Number(match[1]) : 0;
+      const end = match && match[2] ? Number(match[2]) : fileStat.size - 1;
+      if (Number.isNaN(start) || Number.isNaN(end) || start > end || end >= fileStat.size) {
+        res.writeHead(416, { "content-range": `bytes */${fileStat.size}` });
+        res.end();
+        return;
+      }
+      const handle = await fs.open(file, "r");
+      try {
+        const buffer = Buffer.alloc(end - start + 1);
+        await handle.read(buffer, 0, buffer.length, start);
+        res.writeHead(206, {
+          "content-type": contentType,
+          "content-length": buffer.length,
+          "content-range": `bytes ${start}-${end}/${fileStat.size}`,
+          "accept-ranges": "bytes",
+        });
+        res.end(buffer);
+      } finally {
+        await handle.close();
+      }
+      return;
+    }
+    res.writeHead(200, {
+      "content-type": contentType,
+      "content-length": fileStat.size,
+      "accept-ranges": streamableTypes.has(ext) ? "bytes" : "none",
+    });
     res.end(await fs.readFile(file));
   } catch {
     res.writeHead(404, { "content-type": "text/plain; charset=utf-8" });

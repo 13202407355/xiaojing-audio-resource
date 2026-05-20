@@ -1095,10 +1095,10 @@ textarea {
 .ai-video-card video {
   display: block;
   width: 100%;
-  aspect-ratio: 9 / 16;
-  max-height: 520px;
+  aspect-ratio: 16 / 9;
+  min-height: 210px;
   background: #0f1720;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .ai-video-card div {
